@@ -1,1 +1,2 @@
-Welcome to the profile wiki!
+Welcome to the profile wiki!  
+[[ git運用ルール ]]
