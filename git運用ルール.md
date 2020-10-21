@@ -10,12 +10,22 @@
     例. `git checkout -b feature/profile_page`
 1. 実装する
 1. リモートに反映する
+    1. カレントブランチを確認  
+    `git branch` ※上記で作成した作業ブランチ内にいればOK
     1. 変更を確認する  
     `git status`
     1. コミットしたいものをインデックスに登録する  
     `git add [登録したいファイル/ディレクトリ名]` ※  
     参考: [サル先生のGit入門-ワークツリーとインデックス](https://backlog.com/ja/git-tutorial/intro/04/)
-    1. 
+    1. コミットする  
+    `git commit -m "内容がわかるコメント"`  
+    例. `git commit -m "プロフィールページ追加"`  
+    1. リモートに反映する  
+        - 作成したブランチを初めてpushする場合  
+        `git push --set-upstream origin [ブランチ名]` 
+        - 2回目以降  
+        `git push`
+
 
 ## ブランチ名について
 ブランチ名は`feature/[作業箇所がわかるような名称]`にしてください。  
